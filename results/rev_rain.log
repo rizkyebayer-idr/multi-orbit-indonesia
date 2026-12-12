@@ -1,0 +1,338 @@
+1.0 GEO_Ka median outage% @10 dB: 0.631
+1.0 GEO_Ku median outage% @10 dB: 0.05
+1.0 GEO_C median outage% @10 dB: 0.005
+1.0 LEO_Ku40 median outage% @10 dB: 0.071
+1.0 LEO_Ku25 median outage% @10 dB: 0.146
+1.0 LEO_Ka40 median outage% @10 dB: 0.732
+1.0 MEO_Ka35 median outage% @10 dB: 0.832
+1.1 GEO_Ka median outage% @10 dB: 0.679
+1.1 GEO_Ku median outage% @10 dB: 0.06
+1.1 GEO_C median outage% @10 dB: 0.005
+1.1 LEO_Ku40 median outage% @10 dB: 0.082
+1.1 LEO_Ku25 median outage% @10 dB: 0.165
+1.1 LEO_Ka40 median outage% @10 dB: 0.783
+1.1 MEO_Ka35 median outage% @10 dB: 0.901
+1.2 GEO_Ka median outage% @10 dB: 0.722
+1.2 GEO_Ku median outage% @10 dB: 0.069
+1.2 GEO_C median outage% @10 dB: 0.005
+1.2 LEO_Ku40 median outage% @10 dB: 0.093
+1.2 LEO_Ku25 median outage% @10 dB: 0.184
+1.2 LEO_Ka40 median outage% @10 dB: 0.83
+1.2 MEO_Ka35 median outage% @10 dB: 0.965
+1.3 GEO_Ka median outage% @10 dB: 0.761
+1.3 GEO_Ku median outage% @10 dB: 0.08
+1.3 GEO_C median outage% @10 dB: 0.005
+1.3 LEO_Ku40 median outage% @10 dB: 0.104
+1.3 LEO_Ku25 median outage% @10 dB: 0.204
+1.3 LEO_Ka40 median outage% @10 dB: 0.884
+1.3 MEO_Ka35 median outage% @10 dB: 1.023
+{
+ "1.0": {
+  "A1 GEO-only (Ka)": {
+   "corr_median": 0.6309283115249855,
+   "corr_max": 0.7228081410449569,
+   "ind_median": 0.6309283115249855,
+   "corr_worst_month_median": 1.9087388007989492,
+   "corr_hours_median": 55.307175788280226,
+   "sites_meeting_999": 0
+  },
+  "A1 GEO-only (Ka + C fallback)": {
+   "corr_median": 0.004999999999999999,
+   "corr_max": 0.004999999999999999,
+   "ind_median": 3.1546415576249275e-05,
+   "corr_worst_month_median": 0.028430305169134522,
+   "corr_hours_median": 0.4382999999999999,
+   "sites_meeting_999": 20
+  },
+  "A2/A3 LEO-only (Ku)": {
+   "corr_median": 0.07129334911830132,
+   "corr_max": 0.08751161777614734,
+   "ind_median": 0.07129334911830132,
+   "corr_worst_month_median": 0.2866283756867411,
+   "corr_hours_median": 6.249574983710294,
+   "sites_meeting_999": 20
+  },
+  "A4 MEO-only (Ka)": {
+   "corr_median": 0.8318320462963877,
+   "corr_max": 0.9990940835821677,
+   "ind_median": 0.8318320462963877,
+   "corr_worst_month_median": 2.4274083587289033,
+   "corr_hours_median": 72.91839717834135,
+   "sites_meeting_999": 0
+  },
+  "A5 GEO Ka + LEO Ku": {
+   "corr_median": 0.07129334911830132,
+   "corr_max": 0.08751161777614734,
+   "ind_median": 0.0004449378569017111,
+   "corr_worst_month_median": 0.2866283756867411,
+   "corr_hours_median": 6.249574983710294,
+   "sites_meeting_999": 20
+  },
+  "A6 GEO Ka + LEO Ku + MEO Ka": {
+   "corr_median": 0.07129334911830132,
+   "corr_max": 0.08751161777614734,
+   "ind_median": 3.7979421452655702e-06,
+   "corr_worst_month_median": 0.2866283756867411,
+   "corr_hours_median": 6.249574983710294,
+   "sites_meeting_999": 20
+  },
+  "link_median": {
+   "GEO_Ka": 0.6309283115249855,
+   "GEO_Ku": 0.04996935941946052,
+   "GEO_C": 0.004999999999999999,
+   "LEO_Ku40": 0.07129334911830132,
+   "LEO_Ku25": 0.1455856079050299,
+   "LEO_Ka40": 0.7323016934632525,
+   "MEO_Ka35": 0.8318320462963877
+  },
+  "link_worst_month_median": {
+   "GEO_Ka": 1.9087388007989492,
+   "GEO_Ku": 0.21043039010861267,
+   "GEO_C": 0.028430305169134522,
+   "LEO_Ku40": 0.2866283756867411,
+   "LEO_Ku25": 0.533264691632194,
+   "LEO_Ka40": 2.1727823164832243,
+   "MEO_Ka35": 2.4274083587289033
+  },
+  "A01_median": {
+   "GEO_Ka": 25.35117360366572,
+   "GEO_Ku": 7.793032503570023,
+   "GEO_C": 0.27466613574807797,
+   "LEO_Ku40": 8.75362705702414,
+   "LEO_Ku25": 11.686285354181557,
+   "LEO_Ka40": 25.162861107199593,
+   "MEO_Ka35": 26.50193103882495
+  }
+ },
+ "1.1": {
+  "A1 GEO-only (Ka)": {
+   "corr_median": 0.678526226924802,
+   "corr_max": 0.770850821812396,
+   "ind_median": 0.678526226924802,
+   "corr_worst_month_median": 2.03335547911961,
+   "corr_hours_median": 59.47960905222814,
+   "sites_meeting_999": 0
+  },
+  "A1 GEO-only (Ka + C fallback)": {
+   "corr_median": 0.004999999999999999,
+   "corr_max": 0.004999999999999999,
+   "ind_median": 3.3926311346240104e-05,
+   "corr_worst_month_median": 0.028430305169134522,
+   "corr_hours_median": 0.4382999999999999,
+   "sites_meeting_999": 20
+  },
+  "A2/A3 LEO-only (Ku)": {
+   "corr_median": 0.0823210492197146,
+   "corr_max": 0.10050863625884357,
+   "ind_median": 0.0823210492197146,
+   "corr_worst_month_median": 0.32481378419120605,
+   "corr_hours_median": 7.216263174600182,
+   "sites_meeting_999": 19
+  },
+  "A4 MEO-only (Ka)": {
+   "corr_median": 0.9009659659880309,
+   "corr_max": 1.0703925645726504,
+   "ind_median": 0.900965965988031,
+   "corr_worst_month_median": 2.6019149461676827,
+   "corr_hours_median": 78.97867657851079,
+   "sites_meeting_999": 0
+  },
+  "A5 GEO Ka + LEO Ku": {
+   "corr_median": 0.0823210492197146,
+   "corr_max": 0.10050863625884357,
+   "ind_median": 0.000551576320088982,
+   "corr_worst_month_median": 0.32481378419120605,
+   "corr_hours_median": 7.216263174600182,
+   "sites_meeting_999": 19
+  },
+  "A6 GEO Ka + LEO Ku + MEO Ka": {
+   "corr_median": 0.0823210492197146,
+   "corr_max": 0.10050863625884357,
+   "ind_median": 5.090285261223759e-06,
+   "corr_worst_month_median": 0.32481378419120605,
+   "corr_hours_median": 7.216263174600182,
+   "sites_meeting_999": 19
+  },
+  "link_median": {
+   "GEO_Ka": 0.678526226924802,
+   "GEO_Ku": 0.05955113538083634,
+   "GEO_C": 0.004999999999999999,
+   "LEO_Ku40": 0.0823210492197146,
+   "LEO_Ku25": 0.16526983284178237,
+   "LEO_Ka40": 0.7828574233498877,
+   "MEO_Ka35": 0.9009659659880309
+  },
+  "link_worst_month_median": {
+   "GEO_Ka": 2.03335547911961,
+   "GEO_Ku": 0.24510474457738549,
+   "GEO_C": 0.028430305169134522,
+   "LEO_Ku40": 0.32481378419120605,
+   "LEO_Ku25": 0.5954371252418773,
+   "LEO_Ka40": 2.302646467132367,
+   "MEO_Ka35": 2.6019149461676827
+  },
+  "A01_median": {
+   "GEO_Ka": 26.921123876842643,
+   "GEO_Ku": 8.268565048615827,
+   "GEO_C": 0.28011420344907323,
+   "LEO_Ku40": 9.248459928961424,
+   "LEO_Ku25": 12.351840667589515,
+   "LEO_Ka40": 26.486809561043785,
+   "MEO_Ka35": 27.884323071281287
+  }
+ },
+ "1.2": {
+  "A1 GEO-only (Ka)": {
+   "corr_median": 0.7215917986760687,
+   "corr_max": 0.813888479887464,
+   "ind_median": 0.7215917986760687,
+   "corr_worst_month_median": 2.1451242829857673,
+   "corr_hours_median": 63.25473707194418,
+   "sites_meeting_999": 0
+  },
+  "A1 GEO-only (Ka + C fallback)": {
+   "corr_median": 0.004999999999999999,
+   "corr_max": 0.004999999999999999,
+   "ind_median": 3.607958993380343e-05,
+   "corr_worst_month_median": 0.028430305169134522,
+   "corr_hours_median": 0.4382999999999999,
+   "sites_meeting_999": 20
+  },
+  "A2/A3 LEO-only (Ku)": {
+   "corr_median": 0.09335670563004164,
+   "corr_max": 0.11393474441608127,
+   "ind_median": 0.09335670563004164,
+   "corr_worst_month_median": 0.3623632558925082,
+   "corr_hours_median": 8.18364881552945,
+   "sites_meeting_999": 14
+  },
+  "A4 MEO-only (Ka)": {
+   "corr_median": 0.9645974945716307,
+   "corr_max": 1.148056752814333,
+   "ind_median": 0.9645974945716307,
+   "corr_worst_month_median": 2.7609915245401,
+   "corr_hours_median": 84.55661637414914,
+   "sites_meeting_999": 0
+  },
+  "A5 GEO Ka + LEO Ku": {
+   "corr_median": 0.09335670563004164,
+   "corr_max": 0.11393474441608127,
+   "ind_median": 0.000664382099304209,
+   "corr_worst_month_median": 0.3623632558925082,
+   "corr_hours_median": 8.18364881552945,
+   "sites_meeting_999": 14
+  },
+  "A6 GEO Ka + LEO Ku + MEO Ka": {
+   "corr_median": 0.09335670563004164,
+   "corr_max": 0.11393474441608127,
+   "ind_median": 6.554426393538862e-06,
+   "corr_worst_month_median": 0.3623632558925082,
+   "corr_hours_median": 8.18364881552945,
+   "sites_meeting_999": 14
+  },
+  "link_median": {
+   "GEO_Ka": 0.7215917986760687,
+   "GEO_Ku": 0.06947360445864695,
+   "GEO_C": 0.004999999999999999,
+   "LEO_Ku40": 0.09335670563004164,
+   "LEO_Ku25": 0.1844016982574871,
+   "LEO_Ka40": 0.8299176053236414,
+   "MEO_Ka35": 0.9645974945716307
+  },
+  "link_worst_month_median": {
+   "GEO_Ka": 2.1451242829857673,
+   "GEO_Ku": 0.2802515384806964,
+   "GEO_C": 0.028430305169134522,
+   "LEO_Ku40": 0.3623632558925082,
+   "LEO_Ku25": 0.6549418025379137,
+   "LEO_Ka40": 2.422550081778347,
+   "MEO_Ka35": 2.7609915245401
+  },
+  "A01_median": {
+   "GEO_Ka": 28.427286952950165,
+   "GEO_Ku": 8.740190763345169,
+   "GEO_C": 0.28575368545225466,
+   "LEO_Ku40": 9.720754504033652,
+   "LEO_Ku25": 12.989257277989594,
+   "LEO_Ka40": 27.75128108709287,
+   "MEO_Ka35": 29.205423798849424
+  }
+ },
+ "1.3": {
+  "A1 GEO-only (Ka)": {
+   "corr_median": 0.7607454431670391,
+   "corr_max": 0.8638966780839976,
+   "ind_median": 0.7607454431670391,
+   "corr_worst_month_median": 2.24598598118217,
+   "corr_hours_median": 66.68694554802265,
+   "sites_meeting_999": 0
+  },
+  "A1 GEO-only (Ka + C fallback)": {
+   "corr_median": 0.004999999999999999,
+   "corr_max": 0.004999999999999999,
+   "ind_median": 3.8037272158351955e-05,
+   "corr_worst_month_median": 0.028430305169134522,
+   "corr_hours_median": 0.4382999999999999,
+   "sites_meeting_999": 20
+  },
+  "A2/A3 LEO-only (Ku)": {
+   "corr_median": 0.10437410908321676,
+   "corr_max": 0.12706810149870248,
+   "ind_median": 0.10437410908321676,
+   "corr_worst_month_median": 0.3992752915658667,
+   "corr_hours_median": 9.14943440223478,
+   "sites_meeting_999": 9
+  },
+  "A4 MEO-only (Ka)": {
+   "corr_median": 1.0233656074157467,
+   "corr_max": 1.2445833858617124,
+   "ind_median": 1.0233656074157467,
+   "corr_worst_month_median": 2.906695914843251,
+   "corr_hours_median": 89.70822914606435,
+   "sites_meeting_999": 0
+  },
+  "A5 GEO Ka + LEO Ku": {
+   "corr_median": 0.10437410908321676,
+   "corr_max": 0.12706810149870248,
+   "ind_median": 0.0007823408310914992,
+   "corr_worst_month_median": 0.3992752915658667,
+   "corr_hours_median": 9.14943440223478,
+   "sites_meeting_999": 9
+  },
+  "A6 GEO Ka + LEO Ku + MEO Ka": {
+   "corr_median": 0.10437410908321676,
+   "corr_max": 0.12706810149870248,
+   "ind_median": 8.178145793687167e-06,
+   "corr_worst_month_median": 0.3992752915658667,
+   "corr_hours_median": 9.14943440223478,
+   "sites_meeting_999": 9
+  },
+  "link_median": {
+   "GEO_Ka": 0.7607454431670391,
+   "GEO_Ku": 0.0801435228805934,
+   "GEO_C": 0.004999999999999999,
+   "LEO_Ku40": 0.10437410908321676,
+   "LEO_Ku25": 0.20416943753095268,
+   "LEO_Ka40": 0.8844629082652486,
+   "MEO_Ka35": 1.0233656074157467
+  },
+  "link_worst_month_median": {
+   "GEO_Ka": 2.24598598118217,
+   "GEO_Ku": 0.3173278777258871,
+   "GEO_C": 0.028430305169134522,
+   "LEO_Ku40": 0.3992752915658667,
+   "LEO_Ku25": 0.7155837482153142,
+   "LEO_Ka40": 2.5604223753789004,
+   "MEO_Ka35": 2.906695914843251
+  },
+  "A01_median": {
+   "GEO_Ka": 29.876095599653297,
+   "GEO_Ku": 9.1996737856451,
+   "GEO_C": 0.29141836396583193,
+   "LEO_Ku40": 10.172995553952203,
+   "LEO_Ku25": 13.601566443325211,
+   "LEO_Ka40": 28.962977006837512,
+   "MEO_Ka35": 30.4721368848214
+  }
+ }
+}

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# artefacts of an earlier manuscript version (kept locally, not part of the published pipeline)
+mcda_ieee_submission.py
+results_ieee_submission/
+# large third-party map data: download separately (see README)
+*.geojson

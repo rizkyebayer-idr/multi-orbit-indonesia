@@ -1,0 +1,44 @@
+A1 GEO-only cost/Gbps-yr 0.33 unmet 0.21
+A2 LEO-only (foreign) cost/Gbps-yr 0.899 unmet 0.291
+A3 LEO-only (sovereign) cost/Gbps-yr 3.136 unmet 0.112
+A4 MEO-only (leased) cost/Gbps-yr 1.109 unmet 0.813
+A5 GEO + leased LEO cost/Gbps-yr 0.51 unmet 0.0
+A6 Multi-orbit (GEO+LEO+MEO) cost/Gbps-yr 0.519 unmet 0.0
+Equal                      TOPSIS best: A5 GEO + leased LEO            VIKOR best: A5 GEO + leased LEO
+CRITIC                     TOPSIS best: A5 GEO + leased LEO            VIKOR best: A5 GEO + leased LEO
+Entropy                    TOPSIS best: A5 GEO + leased LEO            VIKOR best: A5 GEO + leased LEO
+Connectivity-first         TOPSIS best: A5 GEO + leased LEO            VIKOR best: A5 GEO + leased LEO
+Fiscal-prudence            TOPSIS best: A2 LEO-only (foreign)          VIKOR best: A2 LEO-only (foreign)
+Resilience & sovereignty   TOPSIS best: A5 GEO + leased LEO            VIKOR best: A5 GEO + leased LEO
+Industrial development     TOPSIS best: A6 Multi-orbit (GEO+LEO+MEO)   VIKOR best: A6 Multi-orbit (GEO+LEO+MEO)
+[[7.898600e+01 7.871400e+01 3.300000e-01 6.093590e+02 2.000000e+00
+  6.300000e-01 4.220000e-01 4.069800e+01 3.750000e-01]
+ [7.087500e+01 6.321400e+01 8.990000e-01 2.550000e+01 1.000000e+00
+  7.100000e-02 6.660000e-01 1.000000e+02 7.200000e-02]
+ [8.877600e+01 5.110300e+01 3.136000e+00 4.632680e+02 4.000000e+00
+  7.100000e-02 6.510000e-01 1.000000e+02 4.170000e-01]
+ [1.868400e+01 6.818000e+01 1.109000e+00 1.050000e+03 1.000000e+00
+  8.310000e-01 3.330000e-01 8.139500e+01 8.300000e-02]
+ [1.000000e+02 7.871400e+01 5.100000e-01 6.099590e+02 2.500000e+00
+  7.100000e-02 8.330000e-01 1.000000e+02 9.390000e-01]
+ [1.000000e+02 7.871400e+01 5.190000e-01 1.047726e+03 4.000000e+00
+  7.100000e-02 1.000000e+00 1.000000e+02 1.000000e+00]]
+CRITIC [0.074 0.138 0.138 0.15  0.123 0.096 0.068 0.12  0.092]
+Entropy [0.069 0.08  0.066 0.164 0.175 0.091 0.114 0.067 0.174]
+cross-check Equal {'vikor': 0.9999999999999999, 'saw': 0.8666666666666666, 'promethee': 0.8666666666666666, 'winners': ['A5 GEO + leased LEO', 'A5 GEO + leased LEO', 'A6 Multi-orbit (GEO+LEO+MEO)', 'A6 Multi-orbit (GEO+LEO+MEO)']}
+cross-check CRITIC {'vikor': 0.8666666666666666, 'saw': 0.7333333333333333, 'promethee': 0.7333333333333333, 'winners': ['A5 GEO + leased LEO', 'A5 GEO + leased LEO', 'A6 Multi-orbit (GEO+LEO+MEO)', 'A6 Multi-orbit (GEO+LEO+MEO)']}
+cross-check Entropy {'vikor': 0.7333333333333333, 'saw': 0.8666666666666666, 'promethee': 0.8666666666666666, 'winners': ['A5 GEO + leased LEO', 'A5 GEO + leased LEO', 'A6 Multi-orbit (GEO+LEO+MEO)', 'A6 Multi-orbit (GEO+LEO+MEO)']}
+cross-check Connectivity-first {'vikor': 0.9999999999999999, 'saw': 0.8666666666666666, 'promethee': 0.8666666666666666, 'winners': ['A5 GEO + leased LEO', 'A5 GEO + leased LEO', 'A6 Multi-orbit (GEO+LEO+MEO)', 'A6 Multi-orbit (GEO+LEO+MEO)']}
+cross-check Fiscal-prudence {'vikor': 0.8666666666666666, 'saw': 0.4666666666666666, 'promethee': 0.4666666666666666, 'winners': ['A2 LEO-only (foreign)', 'A2 LEO-only (foreign)', 'A5 GEO + leased LEO', 'A5 GEO + leased LEO']}
+cross-check Resilience & sovereignty {'vikor': 0.9999999999999999, 'saw': 0.8666666666666666, 'promethee': 0.8666666666666666, 'winners': ['A5 GEO + leased LEO', 'A5 GEO + leased LEO', 'A6 Multi-orbit (GEO+LEO+MEO)', 'A6 Multi-orbit (GEO+LEO+MEO)']}
+cross-check Industrial development {'vikor': 0.9999999999999999, 'saw': 0.8666666666666666, 'promethee': 0.8666666666666666, 'winners': ['A6 Multi-orbit (GEO+LEO+MEO)', 'A6 Multi-orbit (GEO+LEO+MEO)', 'A6 Multi-orbit (GEO+LEO+MEO)', 'A6 Multi-orbit (GEO+LEO+MEO)']}
+w9/w3 = 0.25 best A5 GEO + leased LEO [0.529 0.679 0.541 0.335 0.751 0.694]
+w9/w3 = 0.5 best A5 GEO + leased LEO [0.524 0.656 0.537 0.33  0.755 0.699]
+w9/w3 = 1 best A5 GEO + leased LEO [0.508 0.591 0.525 0.312 0.767 0.714]
+w9/w3 = 2 best A5 GEO + leased LEO [0.464 0.468 0.491 0.262 0.801 0.757]
+w9/w3 = 3 best A5 GEO + leased LEO [0.425 0.381 0.459 0.217 0.833 0.798]
+w9/w3 = 4 best A5 GEO + leased LEO [0.398 0.319 0.436 0.182 0.856 0.83 ]
+w9/w3 = 6 best A5 GEO + leased LEO [0.367 0.241 0.408 0.136 0.885 0.873]
+w9/w3 = 8 best A5 GEO + leased LEO [0.352 0.193 0.395 0.108 0.902 0.899]
+w9/w3 = 12 best A6 Multi-orbit (GEO+LEO+MEO) [0.339 0.138 0.383 0.076 0.917 0.929]
+SMAA first-rank acceptability: {'A1 GEO-only': np.float64(0.004), 'A2 LEO-only (foreign)': np.float64(0.144), 'A3 LEO-only (sovereign)': np.float64(0.052), 'A4 MEO-only (leased)': np.float64(0.0), 'A5 GEO + leased LEO': np.float64(0.413), 'A6 Multi-orbit (GEO+LEO+MEO)': np.float64(0.388)}

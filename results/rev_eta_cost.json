@@ -1,0 +1,274 @@
+{
+ "eta_bounds": {
+  "53deg_550km": {
+   "inc": 53.0,
+   "h": 550.0,
+   "theta": 8.450821659246394,
+   "eta": 0.017703,
+   "eta_fp": 0.018342540573451357,
+   "eta_vis": 0.04478671091666667
+  },
+  "20deg_550km": {
+   "inc": 20.0,
+   "h": 550.0,
+   "theta": 8.450821659246394,
+   "eta": 0.043279,
+   "eta_fp": 0.04663862393020208,
+   "eta_vis": 0.135750211
+  },
+  "equatorial_1100km": {
+   "inc": 0.0,
+   "h": 1100.0,
+   "theta": 14.37648358852702,
+   "eta": 0.132886,
+   "eta_fp": 0.10345381494338783,
+   "eta_vis": 0.21305494400000002
+  }
+ },
+ "ratio_by_eta_definition": {
+  "53deg_550km": {
+   "eta": 23.084429044244146,
+   "eta_fp": 22.279555317530335,
+   "eta_vis": 9.124663075407405,
+   "eta_closed_form": 0.017679491810180064
+  },
+  "20deg_550km": {
+   "eta": 10.565922708305386,
+   "eta_fp": 9.804804052047157,
+   "eta_vis": 3.368558807564202,
+   "eta_closed_form": 0.043193935533543115
+  },
+  "equatorial_1100km": {
+   "eta": 5.65880833362138,
+   "eta_fp": 7.268716041386279,
+   "eta_vis": 3.5294952095625183,
+   "eta_closed_form": 0.13333333333333333
+  }
+ },
+ "worked_example_53": {
+  "asin_n": 8.777453758972698,
+  "asin_s": 15.089860184770384,
+  "lat_frac": 0.13259618857635044,
+  "lon_frac": 0.13333333333333333,
+  "eta": 0.01767949181018006
+ },
+ "cost_trend": {
+  "S0 baseline": {
+   "equatorial ring (21)": {
+    "lcoc_median": 3.067685212788913,
+    "ratio_median": 5.63982303166208,
+    "ratio_p5": 2.627167566606474,
+    "ratio_p95": 12.267944038203765,
+    "P_cheaper": 0.0
+   },
+   "consortium ring": {
+    "lcoc_median": 1.179973344422641,
+    "ratio_median": 2.1772040371833903,
+    "ratio_p5": 0.9767843299193397,
+    "ratio_p95": 4.927686323051153,
+    "P_cheaper": 0.05565
+   },
+   "20deg Walker (200)": {
+    "lcoc_median": 5.768615451816382,
+    "ratio_median": 10.586730827933863,
+    "ratio_p5": 4.7528863487386035,
+    "ratio_p95": 24.156430790207352,
+    "P_cheaper": 0.0
+   },
+   "53deg Walker (456)": {
+    "lcoc_median": 12.600253701428421,
+    "ratio_median": 23.11512410865456,
+    "ratio_p5": 10.269503497940017,
+    "ratio_p95": 53.4960084770729,
+    "P_cheaper": 0.0
+   },
+   "GEO_lcoc_median": 0.5471022531690353
+  },
+  "S1 launch price 0.2-1.0 kUSD/kg (GEO capex -12..18%)": {
+   "equatorial ring (21)": {
+    "lcoc_median": 2.5642944714299336,
+    "ratio_median": 5.365738616106969,
+    "ratio_p5": 2.4913794791628323,
+    "ratio_p95": 11.791523256262893,
+    "P_cheaper": 0.0
+   },
+   "consortium ring": {
+    "lcoc_median": 0.9876033549219447,
+    "ratio_median": 2.0820367241781836,
+    "ratio_p5": 0.9220029251613465,
+    "ratio_p95": 4.772777716522193,
+    "P_cheaper": 0.0701
+   },
+   "20deg Walker (200)": {
+    "lcoc_median": 4.789130366287337,
+    "ratio_median": 10.025126020359444,
+    "ratio_p5": 4.360785897335116,
+    "ratio_p95": 23.740858159250482,
+    "P_cheaper": 0.0
+   },
+   "53deg Walker (456)": {
+    "lcoc_median": 10.207930294508401,
+    "ratio_median": 21.396047005030006,
+    "ratio_p5": 9.053753352433542,
+    "ratio_p95": 51.66459980246487,
+    "P_cheaper": 0.0
+   },
+   "GEO_lcoc_median": 0.47921277920618754
+  },
+  "S2 mass manufacturing (q1 x0.5, learning 0.75-0.85)": {
+   "equatorial ring (21)": {
+    "lcoc_median": 1.7650679017771642,
+    "ratio_median": 3.247427324012725,
+    "ratio_p5": 1.5196573967758704,
+    "ratio_p95": 6.995107709148315,
+    "P_cheaper": 0.00325
+   },
+   "consortium ring": {
+    "lcoc_median": 0.6804436622508867,
+    "ratio_median": 1.252050148923896,
+    "ratio_p5": 0.564097876214667,
+    "ratio_p95": 2.8094920389724822,
+    "P_cheaper": 0.3231
+   },
+   "20deg Walker (200)": {
+    "lcoc_median": 2.3944608822233207,
+    "ratio_median": 4.395105518142845,
+    "ratio_p5": 1.9974474194253338,
+    "ratio_p95": 9.82679738586025,
+    "P_cheaper": 0.0005
+   },
+   "53deg Walker (456)": {
+    "lcoc_median": 4.989943642789172,
+    "ratio_median": 9.156929908726621,
+    "ratio_p5": 4.072119815373898,
+    "ratio_p95": 20.73402909620495,
+    "P_cheaper": 0.0
+   },
+   "GEO_lcoc_median": 0.5471022531690353
+  },
+  "S3 next-gen throughput 40-150 Gbps/sat": {
+   "equatorial ring (21)": {
+    "lcoc_median": 0.7898124860823883,
+    "ratio_median": 1.4518659150658975,
+    "ratio_p5": 0.6949247013096406,
+    "ratio_p95": 3.1249218787089172,
+    "P_cheaper": 0.20575
+   },
+   "consortium ring": {
+    "lcoc_median": 0.30493590391228165,
+    "ratio_median": 0.5606431866270118,
+    "ratio_p5": 0.2556108917417216,
+    "ratio_p95": 1.2627320776821194,
+    "P_cheaper": 0.8784
+   },
+   "20deg Walker (200)": {
+    "lcoc_median": 1.4902127819966449,
+    "ratio_median": 2.750168151109899,
+    "ratio_p5": 1.2520009436694426,
+    "ratio_p95": 6.138565230123327,
+    "P_cheaper": 0.014
+   },
+   "53deg Walker (456)": {
+    "lcoc_median": 3.2601452902084023,
+    "ratio_median": 5.9970978656044505,
+    "ratio_p5": 2.7019718294085946,
+    "ratio_p95": 13.663928800696803,
+    "P_cheaper": 0.0
+   },
+   "GEO_lcoc_median": 0.5471022531690353
+  },
+  "S4 = S1+S2+S3 combined": {
+   "equatorial ring (21)": {
+    "lcoc_median": 0.3279038202033523,
+    "ratio_median": 0.6887349726456793,
+    "ratio_p5": 0.3292560101216756,
+    "ratio_p95": 1.4777943823074406,
+    "P_cheaper": 0.78855
+   },
+   "consortium ring": {
+    "lcoc_median": 0.1268466481540843,
+    "ratio_median": 0.26609343358452053,
+    "ratio_p5": 0.12096136560878766,
+    "ratio_p95": 0.6037211441739602,
+    "P_cheaper": 0.99695
+   },
+   "20deg Walker (200)": {
+    "lcoc_median": 0.3748442266278538,
+    "ratio_median": 0.791137413446946,
+    "ratio_p5": 0.36436585778378344,
+    "ratio_p95": 1.7660258438215712,
+    "P_cheaper": 0.68235
+   },
+   "53deg Walker (456)": {
+    "lcoc_median": 0.6959008215436491,
+    "ratio_median": 1.4662813950725293,
+    "ratio_p5": 0.6562229285323093,
+    "ratio_p95": 3.368020098264289,
+    "P_cheaper": 0.22575
+   },
+   "GEO_lcoc_median": 0.4792362120763929
+  },
+  "S6 = S4 with next-gen GEO (300-1000 Gbps)": {
+   "equatorial ring (21)": {
+    "lcoc_median": 0.32736450469670975,
+    "ratio_median": 1.4782872504322975,
+    "ratio_p5": 0.7177367507560929,
+    "ratio_p95": 3.064228557680495,
+    "P_cheaper": 0.1863
+   },
+   "consortium ring": {
+    "lcoc_median": 0.12636869627903735,
+    "ratio_median": 0.5696313226598995,
+    "ratio_p5": 0.26217112187558506,
+    "ratio_p95": 1.24505578750078,
+    "P_cheaper": 0.88065
+   },
+   "20deg Walker (200)": {
+    "lcoc_median": 0.37712171599835,
+    "ratio_median": 1.6989372385571087,
+    "ratio_p5": 0.7851956671385203,
+    "ratio_p95": 3.736056952989804,
+    "P_cheaper": 0.13465
+   },
+   "53deg Walker (456)": {
+    "lcoc_median": 0.6996566490033385,
+    "ratio_median": 3.150414806964835,
+    "ratio_p5": 1.4236025957204017,
+    "ratio_p95": 7.082575680657158,
+    "P_cheaper": 0.0079
+   },
+   "GEO_lcoc_median": 0.2216393088414838
+  },
+  "S5 free satellites and launch (ground + operations only)": {
+   "equatorial ring (21)": {
+    "lcoc_median": 0.4346220928094398,
+    "ratio_median": 0.7930421823921774,
+    "ratio_p5": 0.30893934610946144,
+    "ratio_p95": 1.90749273081167,
+    "P_cheaper": 0.66065
+   },
+   "consortium ring": {
+    "lcoc_median": 0.16750187345638437,
+    "ratio_median": 0.30449995104744737,
+    "ratio_p5": 0.11534806868010855,
+    "ratio_p95": 0.7666021278020633,
+    "P_cheaper": 0.9856
+   },
+   "20deg Walker (200)": {
+    "lcoc_median": 0.14086952791380775,
+    "ratio_median": 0.2570404950005597,
+    "ratio_p5": 0.1001332895504492,
+    "ratio_p95": 0.6182557325100414,
+    "P_cheaper": 0.9967
+   },
+   "53deg Walker (456)": {
+    "lcoc_median": 0.15095072784190205,
+    "ratio_median": 0.2754353648435883,
+    "ratio_p5": 0.10729923759384956,
+    "ratio_p95": 0.6625006424802686,
+    "P_cheaper": 0.99465
+   },
+   "GEO_lcoc_median": 0.5471022531690353
+  }
+ }
+}

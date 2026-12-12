@@ -1,0 +1,9 @@
+# Python dependencies for the numerical pipeline (code/).
+#
+# Tested with numpy 2.x / scipy 1.18 / matplotlib 3.11 on Python 3.11.
+# itur is the import name of the ITU-Rpy package; it ships the ITU-R P.618/676/837/838/839/840
+# coefficient tables and is only needed by prop.py.
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.6
+itur>=0.4.0
