@@ -74,3 +74,17 @@ Replace the country-specific inputs; no model equation needs to change:
 | Use cases, demand, eligibility, lease ranges | `lp.py` (`USES`, `OPTS`), `mixlib.py` |
 | Rubrics, weight profiles, SMAA draws | `mcda.py` |
 | Rain scaling and availability target | `rev_rain.py` |
+
+## License
+
+- Code (`*.py`): MIT License, see [`LICENSE`](LICENSE).
+- Stored outputs (`results/`) and figures (`figures/`): Creative Commons Attribution 4.0
+  International (CC BY 4.0), see [`LICENSE-DATA`](LICENSE-DATA).
+
+Third-party data are not redistributed: ITU-R coefficient tables are provided by the ITU-Rpy
+package, and the Natural Earth map data must be downloaded separately.
+
+## Citation
+
+If you use this code or these results, please cite the associated article (reference to be
+added upon publication).
